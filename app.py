@@ -12,7 +12,7 @@ app = Flask(__name__, template_folder=".")
 
 
 # Reads your API key safely from Render's Environment Variables
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+GROQ_API_KEY = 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
 MODEL_NAME = "openai/gpt-oss-120b"
 CREATOR_NAME = "Mohammed Huzaifa Noorulhaq Khan"
 # =================================================
