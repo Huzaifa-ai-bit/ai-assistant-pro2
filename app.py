@@ -6,7 +6,7 @@ import requests
 from flask import Flask, request, Response, jsonify, render_template
 from duckduckgo_search import DDGS
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder=".")
 
 
 
